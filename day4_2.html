@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .demo-container {
+        max-width: 600px;
+        margin: 20px auto;
+        padding: 20px;
+        font-family: Arial, sans-serif;
+      }
+
+      /* First letter styling */
+      .drop-cap::first-letter {
+        font-size: 3em;
+        float: left;
+        line-height: 1;
+        margin-right: 8px;
+        color: #e74c3c;
+        font-weight: bold;
+      }
+
+      /* Quote styling */
+      .quote {
+        font-style: italic;
+        margin: 20px 0;
+        position: relative;
+        display: inline;
+      }
+
+      .quote::before,
+      .quote::after {
+        content: '"';
+        font-size: 2em;
+        color: #3498db;
+        position: absolute;
+      }
+
+      .quote::before {
+        left: -20px;
+        top: -10px;
+      }
+
+      .quote::after {
+        right: -20px;
+        top: -10px;
+      }
+
+      /* Custom selection */
+      ::selection {
+        background: #f39c12;
+        color: #fff;
+      }
+
+      /* Placeholder styling */
+      input::placeholder {
+        color: #95a5a6;
+        font-style: italic;
+      }
+
+      input {
+        padding: 10px;
+        border: 2px solid #bdc3c7;
+        border-radius: 4px;
+        width: 100%;
+        margin: 10px 0;
+        outline: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="demo-container">
+      <p class="drop-cap">
+        This paragraph demonstrates the first-letter pseudo element. Notice how
+        the first letter is styled differently from the rest. Lorem ipsum dolor
+        sit amet, consectetur adipisicing elit. Consequatur perspiciatis commodi
+        tenetur nam praesentium nisi quasi laudantium autem aliquid temporibus?
+        Tempore ullam voluptatibus nemo ipsam magnam necessitatibus, iure earum
+        accusantium.
+      </p>
+
+      <p class="quote">
+        This is a quoted text that shows before and after pseudo elements.
+      </p>
+
+      <input
+        type="text"
+        placeholder="Try typing here and see the placeholder style"
+      />
+
+      <p>
+        Try selecting any text on this page to see custom selection styling!
+      </p>
+    </div>
+  </body>
+</html>

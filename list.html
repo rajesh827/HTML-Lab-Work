@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #f0f0f0;
+      }
+
+      form {
+        background: #80a49f;
+        padding: 50px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        width: 300px;
+      }
+
+      div {
+        margin-bottom: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <h2>Login Form</h2>
+      <label for="Username">Username:</label>
+      <input type="text" name="username" id="name" />
+      <br /><br />
+      <label for="Email">Email</label>
+      <input type="email" name="email" id="email" required />
+      <br /><br />
+      <label for="password">Password:</label>
+      <input type="password" name="password" id="password" />
+      <br /><br />
+      <button type="reset">Reset</button>
+      <br /><br />
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>

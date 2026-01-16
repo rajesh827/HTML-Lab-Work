@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        width: 200px;
+        height: 100px;
+        background: linear-gradient(
+          169deg,
+          red,
+          yellow,
+          green,
+          blue,
+          indigo,
+          violet
+        );
+        box-shadow: blue 0px 0px 0px 2px inset,
+          rgb(255, 255, 255) 10px -10px 0px -3px, rgb(31, 193, 27) 10px -10px,
+          rgb(255, 255, 255) 20px -20px 0px -3px, rgb(255, 217, 19) 20px -20px,
+          rgb(255, 255, 255) 30px -30px 0px -3px, rgb(255, 156, 85) 30px -30px,
+          rgb(255, 255, 255) 40px -40px 0px -3px, rgb(255, 85, 85) 40px -40px;
+      }
+      .boxx {
+        width: 200px;
+        height: 100px;
+        /* background: radial-gradient(circle, yellow, green, blue); */
+        box-shadow: rgba(240, 46, 170, 0.4) 5px 5px,
+          rgba(240, 46, 170, 0.3) 10px 10px, rgba(240, 46, 170, 0.2) 15px 15px,
+          rgba(240, 46, 170, 0.1) 20px 20px, rgba(240, 46, 170, 0.05) 25px 25px;
+      }
+      .para {
+        font-size: 24px;
+        font-family: Arial, sans-serif;
+      }
+      .para1 {
+        background: rgba(255, 0, 0, 0.5);
+      }
+
+      .para2 {
+        background: red;
+        opacity: 0.5;
+      }
+
+      #text1 {
+        background: lightblue;
+      }
+
+      #text1 ~ p {
+        background: lightgreen;
+      }
+
+      #parent p {
+        background: lightseagreen;
+      }
+
+      input[name] {
+        background: lightskyblue;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="para para1">This is a text</p>
+    <p class="para para2">This is another text</p>
+    <br /><br /><br />
+    <div class="box"></div>
+    <br /><br /><br />
+    <div class="boxx"></div>
+    <br /><br /><br />
+    <p id="text1">This is some text.</p>
+    <p>Text 2</p>
+    <p>Text 3</p>
+    <div id="parent">
+      <p>Text 4</p>
+      <div>
+        <p>Text 5</p>
+      </div>
+      <p>Text 6</p>
+    </div>
+    <br /><br />
+    <input type="text" name="Sample Input" />
+    <br /><br />
+  </body>
+</html>
